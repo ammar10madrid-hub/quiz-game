@@ -8,15 +8,15 @@
 </head>
 <body>
     <div class="container">
-        <div class="start-screen" id="start-screen">
+        <div class="screen" id="start-screen">
             <h1>Quiz Game</h1>
             <p>Test your knowledge with this fun game</p>
             <button id="start-btn">Start Quiz</button>
         </div>
-        <div class="quiz-screen" id="quiz-screen">
+        <div class="screen active" id="quiz-screen">
             <div class="progress-bar" id="progress-bar"></div>
-            <h3>question</h3>
-            <div class="answers-container">
+            <h3>what is the capital of france?</h3>
+            <div id="answers-container">
                 answers will be here
             </div>
             <div class="quiz-info">
@@ -24,7 +24,7 @@
                 <p>Score: <span id="score">0</span></p>
             </div>
         </div>
-        <div class="result-container">
+        <div class="screen" id="result-container">
             <h1>Results</h1>
             <div class="result-info">
                 <p>you scored <span id="total-score">1</span> out of 10</p>
