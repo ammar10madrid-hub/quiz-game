@@ -115,11 +115,11 @@ function selectAnswer (event) {
     const selectedButton = event.target;
     const isCorrect = selectedButton.dataset.correct === "true";
     Array.from(answersContainer.children).forEach((button) => {
-        if (button.dataset === "true") {
+        if (button.dataset.correct === "true") {
             button.classList.add('correct-btn');
         }
         else if(button === selectedButton) {
-            button.classList.add('incorrectBtn');
+            button.classList.add('incorrect-btn');
         }
     })
     if (isCorrect) {

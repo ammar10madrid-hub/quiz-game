@@ -97,6 +97,12 @@ body {
 #answers-container .answers-btn:hover {
     background-color: orange;
 }
+#answers-container .answers-btn.correct-btn {
+    background-color: green;
+}
+#answers-container .answers-btn.incorrect-btn {
+    background-color: red;
+}
 .quiz-info {
     display: flex;
     justify-content: space-between;
